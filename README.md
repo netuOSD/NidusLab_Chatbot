@@ -92,6 +92,7 @@ GEMINI_API_KEY=your_api_key_here
 ### 6. Run the application
 
 ```bash
+python src/create_vector_db.py
 uvicorn src.app:app --reload
 ```
 
