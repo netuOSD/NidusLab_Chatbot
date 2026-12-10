@@ -1,0 +1,97 @@
+[
+  {
+    "page": 8,
+    "figure_number": "Figure 1.5.1.",
+    "caption": "The iterative machine learning workflow. The test set is used only once, after all tuning is complete."
+  },
+  {
+    "page": 12,
+    "figure_number": "Figure 2.2.1.",
+    "caption": "Left: Gaussian curves with different means and spreads. Right: contours of a two- dimensional Gaussian with strongly correlated features."
+  },
+  {
+    "page": 13,
+    "figure_number": "Figure 2.3.1.",
+    "caption": "Gradient descent on a long, narrow valley. A modest learning rate (left) converges smoothly to the minimum (star); a large one (right) zig-zags across the valley."
+  },
+  {
+    "page": 16,
+    "figure_number": "Figure 3.2.1.",
+    "caption": "A least-squares line fitted to 30 noisy observations. The dotted segments are residuals; the fitted line makes the sum of their squares as small as possible."
+  },
+  {
+    "page": 17,
+    "figure_number": "Figure 3.3.",
+    "caption": "1 illustrates both failures on 15 noisy samples of a wave. A straight line cannot follow the curve; a moderate curve captures it well; a very flexible curve passes through every"
+  },
+  {
+    "page": 17,
+    "figure_number": "Figure 3.3.1.",
+    "caption": "Polynomial regression of increasing degree. The dashed curve is the true underlying pattern."
+  },
+  {
+    "page": 18,
+    "figure_number": "Figure 3.4.1.",
+    "caption": "As complexity grows, bias falls and variance rises. Error on new data is lowest in between. Lasso regression. Lasso regression adds a penalty proportional to the sum of the absolute"
+  },
+  {
+    "page": 21,
+    "figure_number": "Figure 4.1.1.",
+    "caption": "Left: the sigmoid function. Right: probability of class 1 predicted by logistic regression on two groups of points; the black line is the decision boundary at probability one half."
+  },
+  {
+    "page": 25,
+    "figure_number": "Figure 5.2.1.",
+    "caption": "Five-fold cross-validation. Every example is used for validation exactly once. Stratified cross-validation. Stratified cross-validation builds the folds so that each one con-"
+  },
+  {
+    "page": 27,
+    "figure_number": "Figure 5.3.1.",
+    "caption": "ROC curves for two classifiers on the same test data. problems only a few hyperparameters really matter."
+  },
+  {
+    "page": 27,
+    "figure_number": "Figure 5.5.1.",
+    "caption": "Training and validation loss during training. The widening gap after the dashed line signals overfitting."
+  },
+  {
+    "page": 29,
+    "figure_number": "Figure 6.1.1.",
+    "caption": "Decision regions of k-NN on two interleaved crescents. One neighbour overfits; seventy- five oversmooth."
+  },
+  {
+    "page": 33,
+    "figure_number": "Figure 7.1.1.",
+    "caption": "A two-level decision tree for loan approval. Every path from the root to a leaf is a readable rule."
+  },
+  {
+    "page": 34,
+    "figure_number": "Figure 7.1.2.",
+    "caption": "Three impurity measures for a two-class group, as the proportion of one class varies. Pruning. Pruning limits the size of a tree to prevent overfitting. Pre-pruning stops growth"
+  },
+  {
+    "page": 36,
+    "figure_number": "Figure 7.3.1.",
+    "caption": "Left: a linear SVM with its margin (dashed) and support vectors (circled). Right: a kernel SVM drawing a curved boundary between two interleaved crescents."
+  },
+  {
+    "page": 39,
+    "figure_number": "Figure 8.1.1.",
+    "caption": "A fully connected network with three inputs, two hidden layers of four units, and two outputs. Every arrow carries its own learned weight—46 parameters in all, including biases."
+  },
+  {
+    "page": 39,
+    "figure_number": "Figure 8.2.1.",
+    "caption": "Common activation functions."
+  },
+  {
+    "page": 43,
+    "figure_number": "Figure 9.1.1.",
+    "caption": "k-means with three clusters. Crosses mark the centroids after 1, 2 and 10 rounds; starting from a poor position, they quickly migrate to the true groups."
+  },
+  {
+    "page": 45,
+    "figure_number": "Figure 9.3.1.",
+    "caption": "Left: the two principal directions of correlated two-dimensional data. Right: explained variance for small images of handwritten digits; about 20 of the 64 components retain 90% of the"
+  }
+]

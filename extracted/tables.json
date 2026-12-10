@@ -1,0 +1,401 @@
+[
+  {
+    "page": 8,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Machine learning builds predictive or descriptive models from data instead of\nhand-writtenrules.\n• Dataareorganisedasexamplesdescribedbyfeaturesand,forsupervisedtasks,a\ntarget.\n• Supervisedlearningdividesintoregression(continuoustargets)andclassification\n(categories).\n• Therealobjectiveisgoodperformanceonunseendata,notonthetrainingdata."
+      ]
+    ]
+  },
+  {
+    "page": 11,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Amedicaltest"
+      ],
+      [
+        "Adiseaseaffects1%ofapopulation. Atestdetectsitin95%ofpeoplewhohaveit,but\nalsowronglysignalsitin5%ofpeoplewhodonot. Outof10000people,about100areill\nand95ofthemtestpositive;ofthe9900healthypeople,about495alsotestpositive. So\nofthe590positiveresults,only95—about16%—aretruecases. Evena“95%accurate”\ntestismostlywrongwhentheconditionisrare,becausethepriormatters."
+      ]
+    ]
+  },
+  {
+    "page": 14,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Dataarestoredasvectorsandmatrices;distancesmeasurehowalikeexamplesare.\n• Probabilityexpressesuncertainty;Bayes’theoremupdatesbeliefswithevidence,\nandpriorsmatter.\n• Learningisoptimisation: choosemodelsettingsthatminimiseanobjective.\n• Gradientdescentanditsstochasticvariantsaretheworkhorsesofmoderntraining;\nthelearningrateisthekeysetting."
+      ]
+    ]
+  },
+  {
+    "page": 16,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Readingafittedmodel"
+      ],
+      [
+        "Amodelforhouseprices(inthousandsofdollars)isfittedonareaandage. Itlearnsan\ninterceptof40,aweightof2.1onareainsquaremetres,andaweightof−1.5onagein\nyears.A100m2houseaged20yearsisthereforepredictedat40+210−30=220thousand\ndollars. Eachextrasquaremetreaddsabout$2100totheprediction;eachadditionalyear\nofagesubtractsabout$1500. Ifthehouseactuallysoldfor235,theresidualis+15."
+      ]
+    ]
+  },
+  {
+    "page": 18,
+    "table_number": 1,
+    "data": [
+      [
+        "Bias2\nVariance\nExpecte\nIrreduci",
+        "d stwesete te srprootr\nble noise"
+      ],
+      [
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "page": 19,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Linear regression predicts a weighted sum of features; each weight has a direct\ninterpretation.\n• Leastsquareschoosestheweightsthatminimisethemeansquarederror.\n• Toolittleflexibilityunderfits;toomuchoverfits.Thebias–variancetrade-offexplains\nwhy.\n• Ridgeandlassopenaltiescontroloverfitting;lassoalsoselectsfeatures."
+      ]
+    ]
+  },
+  {
+    "page": 21,
+    "table_number": 1,
+    "data": [
+      [
+        "",
+        ""
+      ],
+      [
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "page": 21,
+    "table_number": 2,
+    "data": [
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "page": 21,
+    "table_number": 3,
+    "data": [
+      [
+        "WorkedExample:Interpretingacreditmodel"
+      ],
+      [
+        "Alogisticmodelforloandefaultgivesthefeature“numberoflatepayments”aweight\nof0.4. Raisingafeaturebyoneunitaddsitsweighttothelog-odds,whichmultiplies\ntheoddsbyabout1.5. Soeachadditionallatepaymentmakesdefaultroughlyoneanda\nhalftimesaslikelyinoddsterms,allelsebeingequal. Aweightof−0.7on“yearswith\ncurrentemployer”wouldinsteadhalvetheoddsforeachadditionalyear."
+      ]
+    ]
+  },
+  {
+    "page": 22,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Fromscorestoprobabilities"
+      ],
+      [
+        "Athree-class modeloutputsscoresof2.0 for“cat”, 1.0 for“dog”and0.1for“rabbit”.\nSoftmaxconvertsthesetoprobabilitiesofabout66%,24%and10%. Themodelpredicts\n“cat”,butitisnoticeablylesscertainthanthegapbetweentherawscoresmightsuggest."
+      ]
+    ]
+  },
+  {
+    "page": 23,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Logisticregressionconvertsalinearscoreintoaprobabilitywiththesigmoid;its\nboundaryisahyperplane.\n• Itistrainedbyminimisingcross-entropy;weightsdescribemultiplicativechanges\ninodds.\n• Softmaxregressionandone-versus-restextendbinaryclassifierstomanyclasses.\n• Discriminativemodelslearnboundaries;generativemodelslearnhoweachclass\nproducesdata."
+      ]
+    ]
+  },
+  {
+    "page": 25,
+    "table_number": 1,
+    "data": [
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "page": 26,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Whyaccuracycanmislead"
+      ],
+      [
+        "Afrauddetectoristestedon10000transactions,100ofwhicharefraudulent. Itflags120\ntransactions,80ofthemtrulyfraudulent. Accuracyis99.4%,precisionis67%(80of120\nalarmsarereal),recallis80%(80of100fraudscaught),andF1isabout73%. Auseless\nmodelthatneverflagsanythingwouldstillscore99.0%accuracy—but0%recall. On\nimbalanceddata,alwaysreportprecisionandrecall."
+      ]
+    ]
+  },
+  {
+    "page": 27,
+    "table_number": 1,
+    "data": [
+      [
+        "Training loss\nValidation loss",
+        "early stop"
+      ]
+    ]
+  },
+  {
+    "page": 28,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Keeptraining,validationandtestdataseparate;usethetestsetonce.\n• Fiteverypreprocessingstepontrainingdataonlytoavoidleakage.\n• Usecross-validationwhendataarelimited.\n• Choosemeasuresthatmatchtheproblem;onimbalanceddata,relyonprecision,\nrecall,F1andAUC."
+      ]
+    ]
+  },
+  {
+    "page": 30,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Classifyinganewcustomer"
+      ],
+      [
+        "Abankstorespastcustomersdescribedbyscaledincomeandscaledcredithistory,each\nlabelled“repaid”or“defaulted”. Foranewapplicant,itfindsthefivemostsimilarpast\ncustomers: fourrepaidandonedefaulted. Withk =5theapplicantisclassifiedaslikely\ntorepay,andthevotefraction—fourinfive—givesaroughconfidenceof80%."
+      ]
+    ]
+  },
+  {
+    "page": 31,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Filteringamessage"
+      ],
+      [
+        "Inatrainingset,40%ofmessagesarespam. Theword“offer”appearsinmostspam\nbutfewgenuinemessages;theword“meeting”appearsinmanygenuinemessagesand\nalmostnospam. Anewmessagecontains“offer”butnot“meeting”. Bothcluespointthe\nsameway,somultiplyingthepriorbytheper-wordevidenceforeachclassleavesspam\nroughlyfourtimesmoreprobablethangenuinemail. Themessageisclassifiedasspam\nwithaposteriorprobabilityofabout80%."
+      ]
+    ]
+  },
+  {
+    "page": 31,
+    "table_number": 2,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• k-NN predicts from the labels of the most similar training examples; k controls\nsmoothness.\n• Distance-basedmethodsrequirescalingandsufferfromthecurseofdimensionality.\n• NaïveBayescombinesclasspriorswithper-featureevidenceunderanindependence"
+      ]
+    ]
+  },
+  {
+    "page": 37,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Decisiontreessplitgreedilytoreduceimpurity;pruningcontrolsoverfitting.\n• Randomforestsaveragemanydecorrelatedtrees;boostingaddstreesthatcorrect\nearliererrors.\n• SVMschoosethewidest-marginboundary;Ctradesmarginwidthagainsttraining\nerrors.\n• Kernelsgivelinearmethodsnonlinearpower."
+      ]
+    ]
+  },
+  {
+    "page": 39,
+    "table_number": 1,
+    "data": [
+      [
+        "Sigmoid\ntanh\nReLU\nLeaky ReLU",
+        ""
+      ],
+      [
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "page": 40,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Onetrainingstepinwords"
+      ],
+      [
+        "A network predicts a house is worth $250000; it sold for $230000. The forward pass\nproducedthisprediction. Thelossrecordsanerrorof$20000. Back-propagationthen\ntracestheerrorbackwards: theoutputweightsthatpushedthepredictionuparetold\ntoshrinkslightly,andthehiddenunitsthatfedthemaretoldhowthey,inturn,should\nchange. Aftertheupdate,thesamehousewouldbepredictedalittleclosertoitstrue\nprice. Repeatingthisovermillionsofexamplesishowanetworklearns."
+      ]
+    ]
+  },
+  {
+    "page": 41,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Neuronscomputeweightedsumsfollowedbyactivations;layersofneuronsform\nnetworks.\n• Hiddenlayersandnonlinearactivationsallownetworkstolearncomplexpatterns.\n• Back-propagationefficientlyassignsresponsibilityforerrorstoeveryweight.\n• Initialisation, normalisation, residual connections and regularisation make deep\nnetworkstrainableandreliable."
+      ]
+    ]
+  },
+  {
+    "page": 44,
+    "table_number": 1,
+    "data": [
+      [
+        "WorkedExample:Segmentingcustomers"
+      ],
+      [
+        "Aretailerdescribeseachcustomerbyscaledannualspendandscaledvisitfrequency,\nthen runs k-means with three clusters. The result reveals three segments: frequent\nhigh spenders, occasional high spenders, and frequent low spenders. Each centroid\nsummarises a typical customer of its segment and can guide a different marketing\napproach."
+      ]
+    ]
+  },
+  {
+    "page": 45,
+    "table_number": 1,
+    "data": [
+      [
+        ""
+      ],
+      [
+        "Cumulative\nIndividual"
+      ]
+    ]
+  },
+  {
+    "page": 45,
+    "table_number": 2,
+    "data": [
+      [
+        "WorkedExample:Compressingimages"
+      ],
+      [
+        "Each small image of a handwritten digit is described by 64 pixel values. PCA shows\nthatabout20principalcomponentsaccountfor90%ofthevariationacrosstheimages.\nReplacingthe64rawpixelswiththese20componentsshrinksthedatabytwo-thirds,\nremoves much of the pixel noise, and usually leaves classification accuracy almost\nunchanged."
+      ]
+    ]
+  },
+  {
+    "page": 46,
+    "table_number": 1,
+    "data": [
+      [
+        "ChapterSummary"
+      ],
+      [
+        "• Clusteringgroupssimilarexamples;k-meansissimpleandfastbutassumescom-\npact,roundclusters.\n• Gaussian mixtures give soft, elliptical clusters and are fitted by expectation–\nmaximisation.\n• PCAkeepsthedirectionsofgreatestvariationandisthestandardlineardimension-\nalityreduction.\n• Scalefeaturesbeforeanydistance-orvariance-basedmethod."
+      ]
+    ]
+  }
+]
